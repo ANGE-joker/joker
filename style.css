@@ -167,7 +167,7 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; display: grid; gap: 1
 .sr:checked + span { background: var(--accent); color: var(--accent-ink); }
 .sr:focus-visible + span { outline: 3px solid var(--accent); outline-offset: 2px; }
 .sexe { grid-template-columns: 1fr 1fr; gap: 10px; }
-..sexe span { display: flex; align-items: center; justify-content: center; border: 2px solid var(--line); background: var(--bg); border-radius: 18px; min-height: 52px; }
+.sexe span { display: flex; align-items: center; justify-content: center; border: 2px solid var(--line); background: var(--bg); border-radius: 18px; min-height: 52px; }
 .sexe .sr:checked + span { border-color: var(--accent); background: var(--accent-soft); color: var(--ink); }
 .case { display: flex; gap: 12px; align-items: flex-start; font-size: 0.92rem; }
 .case input { width: 24px; height: 24px; margin: 0; accent-color: var(--accent); flex: none; }
