@@ -1,7 +1,7 @@
 {
   "name": "Carnet PEV",
   "short_name": "Carnet PEV",
-  "description": "Calendrier de vaccination du PEV en Côte d’Ivoire : rendez-vous des enfants et des femmes enceintes, vaccins du prochain contact, rappels WhatsApp.",
+  "description": "Calendrier de vaccination du PEV en Côte d’Ivoire : un espace personnel pour les parents et les agents de santé, rendez-vous des enfants et des femmes enceintes, rappels WhatsApp et calendrier.",
   "lang": "fr",
   "dir": "ltr",
   "id": "./",

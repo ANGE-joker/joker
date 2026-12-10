@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' blob:; connect-src 'self' https://*.supabase.co; manifest-src 'self'; worker-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#FFB02E" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0E1030" media="(prefers-color-scheme: dark)">
-<meta name="description" content="Calendrier de vaccination du PEV en Côte d’Ivoire : rendez-vous des enfants et des femmes enceintes, vaccins du prochain contact, rappels WhatsApp.">
+<meta name="description" content="Calendrier de vaccination du PEV en Côte d’Ivoire : un espace personnel pour les parents et les agents de santé, rendez-vous des enfants et des femmes enceintes, rappels WhatsApp et calendrier.">
 <meta name="author" content="AKE Ange Eloi a.k.a Joker">
 <meta name="copyright" content="© 2026 AKE Ange Eloi a.k.a Joker. Tous droits réservés.">
 <meta name="application-name" content="Carnet PEV">
@@ -17,7 +17,7 @@
 <meta name="apple-mobile-web-app-title" content="Carnet PEV">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta property="og:title" content="Carnet PEV">
-<meta property="og:description" content="Calendrier de vaccination du PEV en Côte d’Ivoire : rendez-vous des enfants et des femmes enceintes, vaccins du prochain contact, rappels WhatsApp.">
+<meta property="og:description" content="Calendrier de vaccination du PEV en Côte d’Ivoire : un espace personnel pour les parents et les agents de santé, rendez-vous des enfants et des femmes enceintes, rappels WhatsApp et calendrier.">
 <meta property="og:locale" content="fr_CI">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -35,18 +35,10 @@
   <main id="app"></main>
   <footer class="copyright">© 2026 AKE Ange Eloi a.k.a Joker · Tous droits réservés</footer>
 </div>
-<nav class="nav" aria-label="Navigation principale">
-  <div class="nav-in">
-    <button type="button" data-act="tab" data-tab="agent" id="tab-agent">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9z"/><path d="M9 12h6M9 16h4"/></svg>
-      Agent de santé
-    </button>
-    <button type="button" data-act="tab" data-tab="parent" id="tab-parent">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 20c.5-3.5 3-5.5 5.5-5.5s5 2 5.5 5.5"/><circle cx="17.5" cy="10" r="2.2"/><path d="M16 15.2c2.5-.3 4.5 1.3 5 4.3"/></svg>
-      Espace parent
-    </button>
-  </div>
+<nav class="nav" id="nav" aria-label="Navigation principale" hidden>
+  <div class="nav-in n2" id="nav-in"></div>
 </nav>
+<script src="config.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
